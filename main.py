@@ -45,7 +45,7 @@ class Session:
     # ```
     # SELECT COUNT(id) FROM event_table 
     #   WHERE session_id='<session_id>' AND
-    #         at BETWEEN(NOW() - 7d, NOW()) --imagined datetime syntax
+    #         at BETWEEN NOW() - 7d AND NOW() --imagined datetime syntax
     # ```
     count_7d: Windowed[int] = windowed(
         "7d",
