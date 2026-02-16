@@ -53,5 +53,5 @@ class Session:
             _.id,
             _.at > _.chalk_window,
             _.at < _.chalk_now,
-        ]
+        ].count()
     )
